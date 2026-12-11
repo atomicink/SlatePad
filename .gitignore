@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# macOS / Editors
+.DS_Store
+.idea/
+.vscode/
+
+# Local release / manual zip archives (published as GitHub Release assets)
+release/
+*.zip
